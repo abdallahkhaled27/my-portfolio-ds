@@ -15,7 +15,7 @@ const projects = [
     description: "Built a retrieval-augmented generation system that retrieves relevant information and generates context-aware answers to user queries.",
     technologies: ["Python", "RAG", "Embeddings", "NLP"],
     projectUrl: "",
-    githubUrl: "https://github.com/abdallahkhaled27",
+    githubUrl: "https://github.com/abdallahkhaled27/-Flights-Rag-System",
   },
   {
     number: "02",
@@ -24,14 +24,6 @@ const projects = [
     technologies: ["React.js", "Python", "AI", "APIs"],
     projectUrl: "",
     githubUrl: "https://github.com/abdallahkhaled27/Simple-Football-AI",
-  },
-  {
-    number: "03",
-    title: "Microarray Gene Classification",
-    description: "Built a machine-learning pipeline to classify microarray gene-expression data using preprocessing, dimensionality reduction, and classification techniques.",
-    technologies: ["Python", "Machine Learning", "PCA", "Scikit-learn"],
-    projectUrl: "",
-    githubUrl: "https://github.com/abdallahkhaled27",
   },
 ];
 
@@ -80,7 +72,7 @@ export default function Home() {
         <div className="grid-backdrop absolute inset-x-0 top-0 -z-10 h-[760px]" />
         <div className="mx-auto grid max-w-6xl items-center gap-16 lg:grid-cols-[1.05fr_.95fr] lg:gap-16 xl:gap-20">
           <div className="lg:py-6">
-            <p className="mb-3 text-sm font-medium uppercase tracking-[.2em] text-slate-400">Abdallah Khaled</p>
+            <p className="mb-3 text-sm font-medium uppercase tracking-[.2em] text-slate-400">Abdallah Khaled Abdelwahab</p>
             <p className="mb-5 font-mono text-sm font-medium uppercase tracking-[.16em] text-teal-200">Data Scientist</p>
             <h1 className="max-w-3xl text-5xl font-semibold tracking-[-.065em] text-white sm:text-6xl lg:text-7xl">
               Turning data into <span className="bg-gradient-to-r from-teal-200 to-sky-300 bg-clip-text text-transparent">clear, useful decisions.</span>
@@ -227,7 +219,7 @@ export default function Home() {
       <section id="projects" className="section-anchor border-y border-white/[.08] bg-[#0b101a] px-5 py-24 sm:px-8 lg:py-28">
         <div className="mx-auto max-w-6xl">
           <SectionHeading eyebrow="03 / Work" title="Featured projects" description="Data science and machine learning projects showcasing analysis, modeling, and insights." />
-          <div className="mt-12 grid items-stretch gap-5 md:grid-cols-2 xl:grid-cols-3">
+          <div className="mt-12 grid items-stretch gap-5 md:grid-cols-2">
             {projects.map((project) => (
               <ProjectCard key={project.title} project={project} />
             ))}
@@ -274,7 +266,7 @@ export default function Home() {
                     <p className="text-lg font-semibold text-white">{education.degree}</p>
                     <p className="mt-1 text-sm text-slate-400">{education.school}</p>
                     <p className="mt-3 text-sm text-slate-300">
-                      <span className="text-teal-200 font-medium">Bachelor Project:</span> {education.project}
+                      <span className="font-medium text-teal-200">Bachelor Project:</span> {education.project}
                     </p>
                   </div>
                 </div>
@@ -315,13 +307,13 @@ export default function Home() {
       <footer className="border-t border-white/[.08] px-5 py-8 sm:px-8">
         <div className="mx-auto flex max-w-6xl flex-col gap-4 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <p className="font-medium text-slate-300">Abdallah Khaled</p>
+            <p className="font-medium text-slate-300">Abdallah Khaled Abdelwahab</p>
             <p className="mt-1">Data Scientist</p>
           </div>
           <div className="flex items-center gap-5">
             <SocialLink url={links.github} icon={<GitHub className="h-4 w-4" />} label="GitHub" />
             <SocialLink url={links.linkedin} icon={<LinkedIn className="h-4 w-4" />} label="LinkedIn" />
-            <p>© {new Date().getFullYear()} Abdallah Khaled</p>
+            <p>© {new Date().getFullYear()} Abdallah Khaled Abdelwahab</p>
           </div>
         </div>
       </footer>
