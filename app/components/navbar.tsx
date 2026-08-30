@@ -13,7 +13,7 @@ export function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4 sm:px-6">
       <nav aria-label="Main navigation" className="mx-auto flex max-w-6xl items-center justify-between rounded-2xl border border-white/10 bg-[#0a0e17]/80 px-4 py-3 shadow-2xl shadow-black/20 backdrop-blur-xl sm:px-5">
         <a href="#top" className="group flex items-center gap-2 font-semibold tracking-tight text-white" onClick={closeMenu}>
-          <span className="grid h-7 w-9 place-items-center rounded-lg border border-teal-300/30 bg-teal-300/10 font-mono text-xs text-teal-200 transition group-hover:bg-teal-300/20">AKA</span>
+          <span className="grid h-7 w-7 place-items-center rounded-lg border border-teal-300/30 bg-teal-300/10 font-mono text-xs text-teal-200 transition group-hover:bg-teal-300/20">AK</span>
           <span className="hidden text-sm sm:block">Abdallah Khaled </span>
         </a>
         <div className="hidden items-center gap-5 md:flex">
