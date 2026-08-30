@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Abdallah Khaled Abdelwahab | Data Scientist",
+  title: "Abdallah Khaled Abdelwahab | Full-Stack Engineer",
   description:
-    "Data Science portfolio of Abdallah Khaled Abdelwahab featuring data analysis, machine learning, visualization, and AI projects.",
+    "Full-Stack Engineer building modern, scalable web applications across the frontend and backend.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
